@@ -26,5 +26,5 @@ L'option qui nous intéresse est : **Clone Existing Repository**
 
 L'écran pour cloner le projet s'affiche : 
 
-
+[[/images/gitguiclone.PNG|gitguiclone]]
 
