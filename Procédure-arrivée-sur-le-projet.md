@@ -20,3 +20,11 @@ Afin de récupérer le projet, il faut :
 
 - l'écran d'accueil vous propose trois choix
 
+[[/images/gitgui.PNG|gitgui choice]]
+
+L'option qui nous intéresse est : **Clone Existing Repository**
+
+L'écran pour cloner le projet s'affiche : 
+
+
+
