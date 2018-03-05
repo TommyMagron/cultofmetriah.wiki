@@ -20,4 +20,4 @@ Afin de récupérer le projet, il faut :
 
 - l'écran d'accueil vous propose trois choix
 
-![gitguichoix]([[https://github.com/TommyMagron/projetx/wiki/blob/master/images/gitgui.PNG]])
+[[/images/gitgui.PNG|gitgui choice]]
