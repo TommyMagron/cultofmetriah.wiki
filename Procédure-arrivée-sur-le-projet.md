@@ -28,6 +28,6 @@ L'écran pour cloner le projet s'affiche :
 
 [[/images/gitguiclone.PNG|gitguiclone]]
 
-Dans le champ Source Location, renseigner l'adresse du repository git : https://github.com/TommyMagron/projetx.git
+Dans le champ Source Location, renseigner l'adresse du repository git : https://github.com/TommyMagron/cultofmetriah.git
 
 Dans le champ Target Directory, renseigner le dossier où vous souhaiter trouver le projet.
